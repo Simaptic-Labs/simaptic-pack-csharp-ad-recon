@@ -117,13 +117,5 @@ csharp:
         - Net47
       ReferenceAssemblies: []
       EmbeddedResources: []
-    - Name: CommandLineParserShim
-      Description: Minimal CommandLineParser v2 facade for ADCollector.
-      Location: CommandLineParserShim\
-      Language: CSharp
-      CompatibleDotNetVersions:
-        - Net47
-      ReferenceAssemblies: []
-      EmbeddedResources: []
   ReferenceAssemblies: []
   EmbeddedResources: []

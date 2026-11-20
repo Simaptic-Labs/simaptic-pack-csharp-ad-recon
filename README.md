@@ -20,7 +20,6 @@ upstream commit. See `UPSTREAM.yaml` for full provenance.
 | Source | Upstream | Commit | License |
 |---|---|---|---|
 | `pack/module_source/csharp/ADCollector` | [dev-2null/ADCollector](https://github.com/dev-2null/ADCollector) | [`bf94d6b`](https://github.com/dev-2null/ADCollector/tree/bf94d6bcb40b99956ac29a1ed284b75434e68ee0) | BSD-3-Clause |
-| `pack/module_source/csharp/CommandLineParserShim` | [commandlineparser/commandline](https://github.com/commandlineparser/commandline) | [`1e3607b`](https://github.com/commandlineparser/commandline/tree/1e3607b97af6141743edb3c434c06d5b492f6fb3) | none |
 | `pack/module_source/csharp/EDD` | [FortyNorthSecurity/EDD](https://github.com/FortyNorthSecurity/EDD) | [`ce38301`](https://github.com/FortyNorthSecurity/EDD/tree/ce38301fedbe6e5326e656c02d9c63893a35aded) | none |
 | `pack/module_source/csharp/MonoOptions` | [mono/mono](https://github.com/mono/mono) | [`0f53e9e`](https://github.com/mono/mono/tree/0f53e9e151d92944cacab3e24ac359410c606df6) | MIT |
 | `pack/module_source/csharp/NLogShim` | [NLog/NLog](https://github.com/NLog/NLog) | [`db67c1c`](https://github.com/NLog/NLog/tree/db67c1c9852bf9e246426dacd6422d3e6a0a445a) | none |

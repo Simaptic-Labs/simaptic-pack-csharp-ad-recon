@@ -11,15 +11,6 @@ sources:
     license: BSD-3-Clause
     path: ADCollector3
     repo: https://github.com/dev-2null/ADCollector
-  CommandLineParserShim:
-    author: Giacomo Stelluti Scala (shim)
-    commit: 1e3607b97af6141743edb3c434c06d5b492f6fb3
-    differs:
-      - CommandLineParserShim.cs
-    excluded: []
-    license: none
-    path: ''
-    repo: https://github.com/commandlineparser/commandline
   EDD:
     author: FortyNorthSecurity
     commit: ce38301fedbe6e5326e656c02d9c63893a35aded
