@@ -25,7 +25,7 @@ sources:
     commit: ce38301fedbe6e5326e656c02d9c63893a35aded
     differs: []
     excluded: []
-    license: unspecified — verify before release
+    license: none
     path: ''
     repo: https://github.com/FortyNorthSecurity/EDD
   MonoOptions:
@@ -50,7 +50,7 @@ sources:
     commit: 7c2f22e246ef704bc96c396f66fa854e9ca742b9
     differs: []
     excluded: []
-    license: unspecified — verify before release
+    license: none
     path: ''
     repo: https://github.com/dsnezhkov/TruffleSnout
   SharpEDRChecker:
@@ -74,6 +74,6 @@ sources:
     commit: e33caed1d9ea9871673050d96e04422ebedbf5ee
     differs: []
     excluded: []
-    license: GPL-3.0 — may conflict with pack distribution; verify compatibility
+    license: GPL-3.0
     path: ''
     repo: https://github.com/s0lst1c3/SharpFinder
