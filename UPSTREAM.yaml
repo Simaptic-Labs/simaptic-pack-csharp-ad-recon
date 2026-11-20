@@ -9,7 +9,7 @@ sources:
     differs: []
     excluded: []
     license: BSD-3-Clause
-    path: ''
+    path: ADCollector3
     repo: https://github.com/dev-2null/ADCollector
   EDD:
     author: FortyNorthSecurity
