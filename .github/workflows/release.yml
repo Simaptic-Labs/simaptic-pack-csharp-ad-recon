@@ -1,0 +1,17 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  pack:
+    uses: BC-SECURITY/empire-pack-ci/.github/workflows/pack.yml@70322f7a687ca2c802c7828a35d907153820d787
+    with:
+      empire-ref: v8
+      release: true
+      build-bofs: false
+      build-csharp: true
+    secrets:
+      CI_APP_ID: ${{ secrets.CI_APP_ID }}
+      CI_APP_PRIVATE_KEY: ${{ secrets.CI_APP_PRIVATE_KEY }}

@@ -1,0 +1,53 @@
+# Upstream provenance for vendored sources.
+# Each entry records the upstream repo, the commit the vendored copy matches,
+# the subdirectory in upstream, the license, and files that differ (empty = exact match).
+
+sources:
+  ADCollector:
+    author: dev-2null
+    commit: bf94d6bcb40b99956ac29a1ed284b75434e68ee0
+    differs: []
+    excluded: []
+    license: BSD-3-Clause
+    path: ''
+    repo: https://github.com/dev-2null/ADCollector
+  EDD:
+    author: FortyNorthSecurity
+    commit: ce38301fedbe6e5326e656c02d9c63893a35aded
+    differs: []
+    excluded: []
+    license: unspecified — verify before release
+    path: ''
+    repo: https://github.com/FortyNorthSecurity/EDD
+  TruffleSnout:
+    author: dsnezhkov
+    commit: 7c2f22e246ef704bc96c396f66fa854e9ca742b9
+    differs: []
+    excluded: []
+    license: unspecified — verify before release
+    path: ''
+    repo: https://github.com/dsnezhkov/TruffleSnout
+  SharpEDRChecker:
+    author: PwnDexter
+    commit: 393d8968b5c59d956c3dc84ac1edd2f44600b77a
+    differs: []
+    excluded: []
+    license: BSD-3-Clause
+    path: ''
+    repo: https://github.com/PwnDexter/SharpEDRChecker
+  SharpShares:
+    author: mitchmoser
+    commit: cd42cdad83256797d56e30fc936e87c6f142acb7
+    differs: []
+    excluded: []
+    license: MIT
+    path: ''
+    repo: https://github.com/mitchmoser/SharpShares
+  SharpFinder:
+    author: s0lst1c3
+    commit: e33caed1d9ea9871673050d96e04422ebedbf5ee
+    differs: []
+    excluded: []
+    license: GPL-3.0 — may conflict with pack distribution; verify compatibility
+    path: ''
+    repo: https://github.com/s0lst1c3/SharpFinder

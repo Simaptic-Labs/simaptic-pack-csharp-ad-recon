@@ -1,0 +1,4 @@
+empire_pack_ci: 70322f7a687ca2c802c7828a35d907153820d787
+files: {}
+roots:
+- csharp/situational_awareness
