@@ -19,6 +19,14 @@ sources:
     license: unspecified — verify before release
     path: ''
     repo: https://github.com/FortyNorthSecurity/EDD
+  MonoOptions:
+    author: Jonathan Pryor (mono/mono)
+    commit: 0f53e9e151d92944cacab3e24ac359410c606df6
+    differs: []
+    excluded: []
+    license: MIT
+    path: mcs/class/Mono.Options/Mono.Options
+    repo: https://github.com/mono/mono
   TruffleSnout:
     author: dsnezhkov
     commit: 7c2f22e246ef704bc96c396f66fa854e9ca742b9

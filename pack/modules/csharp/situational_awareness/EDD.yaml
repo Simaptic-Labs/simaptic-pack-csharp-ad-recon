@@ -110,5 +110,13 @@ csharp:
         - Net40
       ReferenceAssemblies: []
       EmbeddedResources: []
+    - Name: MonoOptions
+      Description: Command-line option parser (mono/mono, MIT).
+      Location: MonoOptions\
+      Language: CSharp
+      CompatibleDotNetVersions:
+        - Net40
+      ReferenceAssemblies: []
+      EmbeddedResources: []
   ReferenceAssemblies: []
   EmbeddedResources: []
