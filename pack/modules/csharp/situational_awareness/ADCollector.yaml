@@ -117,5 +117,13 @@ csharp:
         - Net47
       ReferenceAssemblies: []
       EmbeddedResources: []
+    - Name: CommandLineParser
+      Description: Command line option parser (MIT, FSharp removed).
+      Location: CommandLineParser\
+      Language: CSharp
+      CompatibleDotNetVersions:
+        - Net47
+      ReferenceAssemblies: []
+      EmbeddedResources: []
   ReferenceAssemblies: []
   EmbeddedResources: []

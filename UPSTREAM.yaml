@@ -1,7 +1,3 @@
-# Upstream provenance for vendored sources.
-# Each entry records the upstream repo, the commit the vendored copy matches,
-# the subdirectory in upstream, the license, and files that differ (empty = exact match).
-
 sources:
   ADCollector:
     author: dev-2null
@@ -31,7 +27,7 @@ sources:
     author: NLog Contributors (shim)
     commit: db67c1c9852bf9e246426dacd6422d3e6a0a445a
     differs:
-      - NLogShim.cs
+    - NLogShim.cs
     excluded: []
     license: none
     path: ''
@@ -68,3 +64,13 @@ sources:
     license: GPL-3.0
     path: ''
     repo: https://github.com/s0lst1c3/SharpFinder
+  CommandLineParser:
+    author: Giacomo Stelluti Scala
+    commit: 1e3607b97af6141743edb3c434c06d5b492f6fb3
+    path: src/CommandLine
+    license: MIT
+    repo: https://github.com/commandlineparser/commandline
+    differs:
+    - Infrastructure/FSharpOptionHelper.cs removed
+    - FSharp blocks stripped
+    excluded: []
