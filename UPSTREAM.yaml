@@ -64,13 +64,3 @@ sources:
     license: GPL-3.0
     path: ''
     repo: https://github.com/s0lst1c3/SharpFinder
-  CommandLineParser:
-    author: Giacomo Stelluti Scala
-    commit: 1e3607b97af6141743edb3c434c06d5b492f6fb3
-    path: src/CommandLine
-    license: MIT
-    repo: https://github.com/commandlineparser/commandline
-    differs:
-    - Infrastructure/FSharpOptionHelper.cs removed
-    - FSharp blocks stripped
-    excluded: []
