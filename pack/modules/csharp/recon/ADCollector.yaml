@@ -28,7 +28,7 @@ options:
 csharp:
   UnsafeCompile: false
   CompatibleDotNetVersions:
-    - Net40
+    - Net47
   Code: |
     using System;
     using System.IO;
@@ -102,7 +102,23 @@ csharp:
       Location: ADCollector\
       Language: CSharp
       CompatibleDotNetVersions:
-        - Net40
+        - Net47
+      ReferenceAssemblies: []
+      EmbeddedResources: []
+    - Name: NLogShim
+      Description: Minimal NLog facade for ADCollector logging.
+      Location: NLogShim\
+      Language: CSharp
+      CompatibleDotNetVersions:
+        - Net47
+      ReferenceAssemblies: []
+      EmbeddedResources: []
+    - Name: CommandLineParserShim
+      Description: Minimal CommandLineParser v2 facade for ADCollector.
+      Location: CommandLineParserShim\
+      Language: CSharp
+      CompatibleDotNetVersions:
+        - Net47
       ReferenceAssemblies: []
       EmbeddedResources: []
   ReferenceAssemblies: []

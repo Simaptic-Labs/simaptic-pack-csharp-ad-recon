@@ -108,5 +108,13 @@ csharp:
         - Net40
       ReferenceAssemblies: []
       EmbeddedResources: []
+    - Name: CommandLineParserShim
+      Description: Minimal CommandLineParser v2 facade for TruffleSnout.
+      Location: CommandLineParserShim\
+      Language: CSharp
+      CompatibleDotNetVersions:
+        - Net40
+      ReferenceAssemblies: []
+      EmbeddedResources: []
   ReferenceAssemblies: []
   EmbeddedResources: []

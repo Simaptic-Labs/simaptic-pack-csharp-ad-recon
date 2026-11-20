@@ -11,6 +11,15 @@ sources:
     license: BSD-3-Clause
     path: ADCollector3
     repo: https://github.com/dev-2null/ADCollector
+  CommandLineParserShim:
+    author: Giacomo Stelluti Scala (shim)
+    commit: 1e3607b97af6141743edb3c434c06d5b492f6fb3
+    differs:
+      - CommandLineParserShim.cs
+    excluded: []
+    license: none
+    path: ''
+    repo: https://github.com/commandlineparser/commandline
   EDD:
     author: FortyNorthSecurity
     commit: ce38301fedbe6e5326e656c02d9c63893a35aded
@@ -27,6 +36,15 @@ sources:
     license: MIT
     path: mcs/class/Mono.Options/Mono.Options
     repo: https://github.com/mono/mono
+  NLogShim:
+    author: NLog Contributors (shim)
+    commit: db67c1c9852bf9e246426dacd6422d3e6a0a445a
+    differs:
+      - NLogShim.cs
+    excluded: []
+    license: none
+    path: ''
+    repo: https://github.com/NLog/NLog
   TruffleSnout:
     author: dsnezhkov
     commit: 7c2f22e246ef704bc96c396f66fa854e9ca742b9
