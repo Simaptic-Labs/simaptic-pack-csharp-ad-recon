@@ -8,9 +8,9 @@ They are for authorized security testing, red-team engagements and research only
 ## Provenance
 
 - Shared source files (listed in `shared-sources.lock`) are copies kept in step
-  with `empire-pack-ci`'s `shared-sources.yaml` through sync PRs. Do not edit one
+  with `simaptic-pack-ci`'s `shared-sources.yaml` through sync PRs. Do not edit one
   in this repository.
-- CI is the reusable workflow of `BC-SECURITY/empire-pack-ci`, pinned by full
+- CI is the reusable workflow of `Simaptic-Labs/simaptic-pack-ci`, pinned by full
   commit SHA in `.github/workflows/`.
 
 ## Reporting
