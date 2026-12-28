@@ -64,3 +64,8 @@ sources:
     license: GPL-3.0
     path: ''
     repo: https://github.com/s0lst1c3/SharpFinder
+references:
+  - location: nuget/CommandLineParser/2.7.82/CommandLine.dll
+    nuget: CommandLineParser@2.7.82
+    license: MIT
+    author: gsscoder / commandlineparser contributors
