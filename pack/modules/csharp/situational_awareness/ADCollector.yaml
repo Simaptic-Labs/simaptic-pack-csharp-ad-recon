@@ -114,7 +114,6 @@ csharp:
           Source:
             NuGet: CommandLineParser@2.7.82
             Path: lib/net461/CommandLine.dll
-          Sha256: cdd1eea8dd04fbf463d9c6f5b65541abd0536fd7e79dcd4dae796a50048b5592
           Deploy: Merge
       EmbeddedResources: []
     - Name: NLogShim
