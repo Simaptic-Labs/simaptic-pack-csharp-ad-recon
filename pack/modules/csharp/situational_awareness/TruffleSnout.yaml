@@ -28,6 +28,7 @@ options:
       - '-d corp.local'
 csharp:
   UnsafeCompile: false
+  MergeReferences: true
   CompatibleDotNetVersions:
     - Net47
   Code: |
@@ -106,7 +107,13 @@ csharp:
       Language: CSharp
       CompatibleDotNetVersions:
         - Net47
-      ReferenceAssemblies: []
+      ReferenceAssemblies:
+        - Name: CommandLine
+          Location: nuget/CommandLineParser/2.7.82/CommandLine.dll
+          Source:
+            NuGet: CommandLineParser@2.7.82
+            Path: lib/net461/CommandLine.dll
+          Deploy: Merge
       EmbeddedResources: []
   ReferenceAssemblies: []
   EmbeddedResources: []

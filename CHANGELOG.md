@@ -7,6 +7,15 @@ option, major for a removed or renamed module or a removed option.
 
 ## [Unreleased]
 
+## [1.0.1]
+
+### Fixed
+
+- `csharp_recon_adcollector` and `csharp_recon_trufflesnout`: pin
+  `CommandLineParser 2.7.82` (`CommandLine.dll`) as a module reference now that the
+  compiler engine no longer bundles it. Both modules set `MergeReferences: true` so
+  the parser is merged into the self-contained module exe (`Deploy: Merge`).
+
 ## [1.0.0]
 
 ### Added

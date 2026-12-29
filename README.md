@@ -27,4 +27,10 @@ upstream commit. See `UPSTREAM.yaml` for full provenance.
 | `pack/module_source/csharp/SharpFinder` | [s0lst1c3/SharpFinder](https://github.com/s0lst1c3/SharpFinder) | [`e33caed`](https://github.com/s0lst1c3/SharpFinder/tree/e33caed1d9ea9871673050d96e04422ebedbf5ee) | GPL-3.0 |
 | `pack/module_source/csharp/SharpShares` | [mitchmoser/SharpShares](https://github.com/mitchmoser/SharpShares) | [`cd42cda`](https://github.com/mitchmoser/SharpShares/tree/cd42cdad83256797d56e30fc936e87c6f142acb7) | MIT |
 | `pack/module_source/csharp/TruffleSnout` | [dsnezhkov/TruffleSnout](https://github.com/dsnezhkov/TruffleSnout) | [`7c2f22e`](https://github.com/dsnezhkov/TruffleSnout/tree/7c2f22e246ef704bc96c396f66fa854e9ca742b9) | none |
+
+### Reference assemblies
+
+| Assembly | Source | License | Author |
+|---|---|---|---|
+| `nuget/CommandLineParser/2.7.82/CommandLine.dll` | NuGet `CommandLineParser@2.7.82` | MIT | gsscoder / commandlineparser contributors |
 <!-- sources:end -->
